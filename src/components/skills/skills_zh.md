@@ -1,0 +1,7 @@
+- 熟悉 `React`、`Vue`、`TypeScript`、`Umi`、`Webpack/Vite` 技术
+- 具备 `Python + FastAPI + MySQL + Linux + Nginx` 全栈开发及部署能力
+- 深度使用 `Codex`、`Claude Code`、`Cursor` AI Coding 工具
+- 熟悉 AI Agent 与 RAG 应用开发，掌握 `LangChain`、`LangGraph`、`Claude Agent SDK` 等核心技术
+- 熟悉 `ECharts`、`G2`、`G6`、`X6` 等可视化技术，具备大数据量表格、图谱和报表类复杂页面开发经验
+- 熟悉 `Electron + Electron-Builder` 跨平台桌面应用开发
+- 独立开发过多个web应用（ 从0到1）
